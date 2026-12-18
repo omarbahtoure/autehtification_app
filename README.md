@@ -1,17 +1,35 @@
-# autehtification_app
+# Authentication App — connexion, inscription et tableau de bord (Flutter)
 
-authentfication
+Application Flutter d'apprentissage autour des **parcours d'authentification** et de la **saisie de données** : formulaires, navigation par onglets et graphique de synthèse.
 
-## Getting Started
+## Fonctionnalités
 
-This project is a starting point for a Flutter application.
+- **Connexion** et **inscription** avec formulaires (`TextFormField`).
+- **Navigation par onglets** (`BottomNavigationBar`) : accueil, statistiques, liste.
+- **Formulaire de données** pour saisir des informations utilisateur.
+- **Graphique** circulaire de synthèse avec `fl_chart`.
+- **Thème** centralisé (palette de couleurs dans `lib/Theme/app_colors.dart`).
 
-A few resources to get you started if this is your first Flutter project:
+## Structure
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```
+lib/
+├── main.dart
+├── Theme/app_colors.dart
+└── screens/   login, inscription, navigation, formulaire, graphique
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Lancer le projet
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Stack
+
+Flutter · Dart · fl_chart
+
+---
+
+**Oumar Bah Touré** — Software & AI Engineer · [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
