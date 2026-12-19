@@ -1,4 +1,4 @@
-# Authentication App — connexion, inscription et tableau de bord (Flutter)
+# Authentication App : connexion, inscription et tableau de bord (Flutter)
 
 Application Flutter d'apprentissage autour des **parcours d'authentification** et de la **saisie de données** : formulaires, navigation par onglets et graphique de synthèse.
 
@@ -30,6 +30,6 @@ flutter run
 
 Flutter · Dart · fl_chart
 
----
+## Auteur
 
-**Oumar Bah Touré** — Software & AI Engineer · [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
+**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
