@@ -32,4 +32,4 @@ Flutter · Dart · fl_chart
 
 ## Auteur
 
-**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
+**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://bahoumartoure.vercel.app) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
